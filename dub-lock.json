@@ -1,0 +1,40 @@
+{
+  "dependencies": {
+    "asciitable": {
+      "version": "0.0.17",
+      "sha256": "1kpbsnbq7kf9piyjzkm3ynsnzbhxfsr4kkii0f342n3w4xay8mwg"
+    },
+    "color": {
+      "version": "0.0.9",
+      "sha256": "1n3ga2fwgb1w7pkfmmw0awk58hc0x18r3ca3cn5rm99nfgag0hil"
+    },
+    "colored": {
+      "version": "0.0.33",
+      "sha256": "1djg3lblp0ir75li0g5zx3dj11gpknk9zv73pmzp28vzanifv1xr"
+    },
+    "mir-algorithm": {
+      "version": "3.22.3",
+      "sha256": "0z4zdac9jhdlkb67m8jny006pw0j05sbvn21qsiibk5sazf1dzrp"
+    },
+    "mir-core": {
+      "version": "1.7.1",
+      "sha256": "15m1n48fcmh5pw3w4ww5qfzwkdglflpzc3xmxmrlvd30swyyr85j"
+    },
+    "mir-cpuid": {
+      "version": "1.2.11",
+      "sha256": "1gxrnvvy34cfi71p8a0s904z3zp1l7k9qvliacxmhvykxr1nhrsf"
+    },
+    "mir-ion": {
+      "version": "2.3.3",
+      "sha256": "1fvl0gd627i4r9fvaz2pl5g5bqgf538vbnk31mc5xacmln54cwps"
+    },
+    "silly": {
+      "version": "1.1.1",
+      "sha256": "0fz7ib715sfk3w69i6xns5pwd4caahvfqjf32v13daxm1ms8xdzz"
+    },
+    "unit-threaded": {
+      "version": "2.2.3",
+      "sha256": "070qlnr33miyg6w6q8yvry8nnxng23vdklvbr94dmjrbplxb9fy8"
+    }
+  }
+}

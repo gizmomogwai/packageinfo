@@ -4,9 +4,14 @@ up. This package helps keeping an overview. See [[https://forum.dlang.org/post/t
 for discussion of this.
 
 ** Basic Usage
-Please add the following to your artifact (after =dub fetch packageinfo=).
+The =packageinfo= binary must be on =PATH=. It is not published to the
+Dub registry, so it cannot be fetched with =dub=; use the Nix flake
+instead (e.g. as a flake input and in =nativeBuildInputs= of a
+=buildDubPackage=, or install it with =nix profile install
+github:gizmomogwai/packageinfo=).
+Then add the following to your artifact:
 #+BEGIN_SRC dub.sdl
-  preGenerateCommands "$DUB run packageinfo"
+  preGenerateCommands "$DUB run packageinfo || packageinfo"
   sourcePaths "source" "out/generated/packageinfo"
   importPaths "source" "out/generated/packageinfo"
 #+END_SRC
